@@ -1,0 +1,171 @@
+/* ============================================================
+   OBSERVATORIO 7GT — ESTILOS GLOBALES
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root {
+    --crema-cielo:      #FAF6EE;
+    --azul-tormenta:    #1B3A5C;
+    --naranja-solar:    #E8762C;
+    --verde-lectura:    #3D7068;
+    --carbon-instrumento: #2A2A28;
+    --dorado-dato:      #D4A23A;
+
+    --crema-cielo-suave: #F2EDE0;
+    --azul-tormenta-suave: #EAF0F5;
+    --naranja-solar-suave: #FCEBDD;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--crema-cielo);
+    color: var(--carbon-instrumento);
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, .font-display {
+    font-family: 'Newsreader', serif;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+.font-mono, .valor-numerico {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+}
+
+/* ── Barra de navegación superior ────────────────────────── */
+.navbar-observatorio {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 40px;
+    background-color: var(--crema-cielo);
+    border-bottom: 1.5px solid var(--carbon-instrumento);
+}
+
+.navbar-logo {
+    font-family: 'Newsreader', serif;
+    font-weight: 600;
+    font-size: 22px;
+    color: var(--azul-tormenta);
+    text-decoration: none;
+    letter-spacing: -0.01em;
+}
+
+.navbar-links a {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--carbon-instrumento);
+    text-decoration: none;
+    margin-left: 32px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar-links a:hover {
+    border-bottom: 2px solid var(--dorado-dato);
+}
+
+.navbar-links a.activo-meteo {
+    color: var(--azul-tormenta);
+    border-bottom: 2px solid var(--azul-tormenta);
+}
+
+.navbar-links a.activo-fv {
+    color: var(--naranja-solar);
+    border-bottom: 2px solid var(--naranja-solar);
+}
+
+/* ── Tarjetas de selección (Home) ─────────────────────────── */
+.tarjeta-seccion {
+    border: 1.5px solid var(--carbon-instrumento);
+    border-radius: 4px;
+    padding: 36px 32px;
+    text-decoration: none;
+    display: block;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    cursor: pointer;
+}
+
+.tarjeta-seccion:hover {
+    transform: translateY(-4px);
+    box-shadow: 6px 6px 0px var(--carbon-instrumento);
+}
+
+.tarjeta-meteo {
+    background-color: var(--azul-tormenta-suave);
+}
+
+.tarjeta-fv {
+    background-color: var(--naranja-solar-suave);
+}
+
+.tarjeta-icono {
+    font-size: 38px;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.tarjeta-titulo {
+    font-family: 'Newsreader', serif;
+    font-weight: 600;
+    font-size: 26px;
+    margin: 0 0 8px 0;
+}
+
+.tarjeta-meteo .tarjeta-titulo { color: var(--azul-tormenta); }
+.tarjeta-fv .tarjeta-titulo { color: var(--naranja-solar); }
+
+.tarjeta-subtitulo {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: var(--carbon-instrumento);
+    opacity: 0.75;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* ── Paneles de instrumento (cards de KPI) ────────────────── */
+.panel-kpi {
+    border: 1px solid var(--carbon-instrumento);
+    border-radius: 4px;
+    padding: 18px 20px;
+    background-color: #ffffff;
+}
+
+.panel-kpi-eyebrow {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    opacity: 0.6;
+    margin: 0 0 6px 0;
+}
+
+.panel-kpi-valor {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* ── Línea de horizonte SVG (signature) ───────────────────── */
+.horizonte-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+}
+
+/* ── Controles Dash (dropdown, etc.) ──────────────────────── */
+.Select-control, .dash-dropdown {
+    font-family: 'Inter', sans-serif !important;
+}

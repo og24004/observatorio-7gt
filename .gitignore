@@ -1,0 +1,19 @@
+# Entornos Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+env/
+
+# Datos crudos (no se suben — solo los pre-procesados)
+planta_fotovoltaica/
+7GT-*.csv
+
+# Jupyter
+*.ipynb
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+*.log

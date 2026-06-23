@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: observatorio-7gt
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:server --workers 1 --timeout 120
+    plan: free
